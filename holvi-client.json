@@ -1,0 +1,16 @@
+{
+  "client_id": "https://furioni.github.io/holvi-client.json",
+  "client_name": "KPK Kirjanpitoavustaja",
+  "redirect_uris": [
+    "http://127.0.0.1:47182/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native",
+  "scope": "user:openfinance_profile:read banking:read"
+}
